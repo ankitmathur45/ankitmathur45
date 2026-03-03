@@ -10,9 +10,18 @@ Currently committing to code daily (or atleast trying to) and building in public
 - 🧠 LLMs & Generative AI
 - 🚀 Building and deploying real apps
 
-## GitHub Stats
+## Currently Learning
 
-![Ankit's GitHub stats](https://github-readme-stats.vercel.app/api?username=ankitmathur45&show_icons=true&theme=dark&hide_border=true)
+- Running local LLMs and fine-tuning models
+- Building end-to-end ML pipelines
+- Deploying apps with FastAPI and Streamlit
+
+## 2026 Goals
+
+- ✅ Set up ML development environment
+- ⬜ Complete 10 end-to-end projects
+- ⬜ Build and deploy 3 real apps
+- ⬜ Contribute to an open source ML project
 
 ## What I Believe
 
