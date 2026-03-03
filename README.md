@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ankit 👋
 
-<!--
-**ankitmathur45/ankitmathur45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Physicist turned into data scientist into a manager and now back to builder, getting back to hands-on coding after a few years away from it.
+Currently committing to code daily (or atleast trying to) and building in public.
 
-Here are some ideas to get you started:
+## What I'm Working On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 Machine Learning & Statistics
+- 👁️ Computer Vision
+- 🧠 LLMs & Generative AI
+- 🚀 Building and deploying real apps
+
+## GitHub Stats
+
+![Ankit's GitHub stats](https://github-readme-stats.vercel.app/api?username=ankitmathur45&show_icons=true&theme=dark&hide_border=true)
+
+## What I Believe
+
+> Small daily commits beat occasional bursts. Building in public keeps you honest.
+
+---
+
+⚡ Always learning. Always shipping.
